@@ -1,0 +1,7 @@
+{
+  "name": "GestureFlow - AI Hand Gesture Control",
+  "description": "An advanced web application that uses your webcam and the Gemini API to recognize hand gestures in real-time, simulating desktop control actions like scrolling, clicking, and media playback.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

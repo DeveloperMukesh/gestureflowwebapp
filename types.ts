@@ -1,0 +1,11 @@
+
+export enum Gesture {
+  NONE = 'NONE',
+  SCROLL_UP = 'SCROLL_UP',
+  SCROLL_DOWN = 'SCROLL_DOWN',
+  CLICK = 'CLICK',
+  OPEN_PALM = 'OPEN_PALM',
+  THUMBS_UP = 'THUMBS_UP',
+  VICTORY = 'VICTORY',
+  UNKNOWN = 'UNKNOWN'
+}
